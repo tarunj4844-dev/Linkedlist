@@ -1,0 +1,6 @@
+{
+  "name": "Linked List Simulator",
+  "description": "An interactive, step-by-step Linked List simulator for data structure labs, featuring visual insertions, deletions, searching, reversals, and dynamic pseudocode tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
